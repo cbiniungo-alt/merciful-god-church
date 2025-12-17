@@ -1,0 +1,389 @@
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern sans-serif */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #87CEFA; /* Soft grey background */
+    color: #333; /* Dark text for readability */
+}
+
+
+/* ===========================
+   HEADER + LOGO + NAV
+=========================== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #B0C4DE;
+    border-bottom: 2px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+}
+
+.logo span {
+    font-size: 1.8rem;      /* Augmente la taille du texte (ajustez si nécessaire) */
+    font-weight: bold;
+    color: #333; 
+}
+
+/* ===========================
+   NAV TABS
+=========================== */
+.tab {
+    display: flex;
+    gap: 10px;
+}
+
+.tab button {
+    background: #0066cc;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.tab button:hover {
+    background: #004c99;
+}
+
+.tab button.active {
+    background: #003366;
+}
+
+/* Hide tab content by default */
+.tabcontent {
+    display: none;
+    padding: 20px 30px;
+    border-top: none;
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+.hero {
+    width: 100%;
+    height: 100vh;
+    background: url("hero-background1.jpg") no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45); /* Hero dark overlay */
+    top: 0;
+    left: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+}
+
+/* ===========================
+   CONTENT SECTIONS
+=========================== */
+.content {
+    padding: 50px 30px;
+    text-align: center;
+}
+
+.content h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+
+}
+
+/* Sermon Boxes */
+.sermon-box, .event-box {
+    padding: 20px;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    margin: 20px auto;
+    max-width: 500px;
+}
+
+.sermon-box a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #cc0000;
+    font-weight: bold;
+}
+
+/* Upcoming Events Styles */
+.events-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.event-img,
+.event-video {
+    width: 300px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.event-video {
+    background: #000; /* For empty load area */
+}
+
+/* Event box styling */
+.event-box {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 15px 20px;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.15);
+    margin-top: 20px;
+    text-align: center;
+}
+
+
+
+/* ===========================
+   SOCIAL ICONS
+=========================== */
+.social-icons {
+    margin-top: 20px;
+	align-items: center;
+}
+
+.social-icon {
+    font-size: 24px;
+    margin: 10px;
+    color: white;
+    background: #0066cc;
+    padding: 12px;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    background: #003366;
+}
+
+.fb { background: #3b5998; }
+.yt { background: #cc0000; }
+
+
+/* ===========================
+   FLOATING BUTTONS
+=========================== */
+.floating-donate,
+.floating-join {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #0066cc;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+.floating-join {
+    bottom: 80px;
+}
+
+.floating-donate:hover,
+.floating-join:hover {
+    background: #003366;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #B0C4D4;
+    margin-top: 40px;
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .tab {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+/* ===========================
+   MEDIA GALLERY (SMALLER SIZE)
+=========================== */
+
+/* --- Media Gallery Section Styles --- */
+
+.media-gallery {
+    display: flex;         /* Use Flexbox layout */
+    flex-wrap: wrap;       /* Allow items to wrap to the next line when the container is full */
+    gap: 10px;             /* Space between the images/video */
+    margin-top: 15px;
+    justify-content: center; /* Centers the gallery items within the parent container */
+}
+
+.media-gallery img,
+.media-gallery video {
+    /* flex-basis: 200px; sets the ideal width for each item */
+    /* flex-grow: 1; allows items to stretch to fill empty space in a row */
+    flex: 1 1 200px;       
+
+    height: 450px;         /* Sets a fixed, uniform height for all thumbnails */
+    object-fit: cover;     /* Ensures images are cropped nicely without stretching */
+    object-position: top center; /* Keeps heads visible by focusing the crop on the top */
+    
+    border-radius: 5px; 
+    display: block;    
+    transition: transform 0.2s; 
+}
+
+.media-gallery img:hover,
+.media-gallery video:hover {
+    transform: scale(1.03); 
+    cursor: pointer; 
+}
+
+
+
+/* Responsive mobile layout */
+@media (max-width: 600px) {
+    #media-gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+    #media-gallery .media-item {
+        max-width: 90%;
+        height: 200px;
+    }
+}
+.language-switcher {
+    margin-top: 10px;
+    text-align: right;
+    padding-right: 20px;
+}
+
+.language-switcher button {
+    background-color: #007BFF;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 5px;
+    font-size: 0.8rem;
+	cursor: pointer;
+}
+
+.language-switcher button:hover {
+    background-color: #0056b3;
+}
+
+h1[data-key], p[data-key] {
+    transition: color 0.3s ease;
+}
+.evangelisation-img {
+    width: 200%;
+    max-width: 350px;
+    height: auto;
+
+    padding: 10px;
+    background-color: #ffffff;
+
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+    display: block;
+    margin: 0 auto;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.evangelisation-img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+.watch-link {
+    display: inline-block;
+    background-color: #ff0000; /* YouTube Red */
+    color: #ffffff !important; /* White text */
+    padding: 10px 20px;
+    text-decoration: none; /* Removes the underline */
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background 0.3s ease;
+}
+
+.watch-link:hover {
+    background-color: #cc0000; /* Darker red when you hover over it */
+}

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sermons – Merciful God Church</title>
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+
+    <style>
+
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f6f6f6;
+            color: #222;
+        }
+
+        /* HEADER */
+        header {
+            background: #ffffff;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid #eee;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .logo img {
+            width: 50px;
+            height: 50px;
+            margin-right: 8px;
+            border-radius: 50%;
+        }
+
+        /* NAVIGATION */
+        .nav buttom {
+            background: #003366;
+            padding: 8px 14px;
+            border-radius: 6px;
+            margin-left: 6px;
+        }
+
+        .nav buttom a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .nav .active {
+            background: #0055aa;
+        }
+
+        /* PAGE TITLE */
+        .page-title {
+            text-align: center;
+            padding: 40px 10px;
+            background: #003366;
+            color: white;
+        }
+
+        .page-title h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        /* SPEAKER DROPDOWN */
+        .speaker-filter {
+            margin: 30px auto;
+            text-align: center;
+        }
+
+        .speaker-filter label {
+            font-size: 18px;
+            margin-right: 10px;
+        }
+
+        .enmse_speakers {
+            padding: 10px;
+            width: 250px;
+            border-radius: 6px;
+            border: 2px solid #003366;
+            font-size: 16px;
+        }
+
+        /* SERMON CARDS */
+        .sermon-list {
+            max-width: 900px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .sermon-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 6px solid #003366;
+            box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+        }
+
+        .sermon-card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .sermon-card p {
+            margin-bottom: 15px;
+        }
+
+        .watch-link {
+            display: inline-block;
+            background: #cc0000;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .watch-link i {
+            margin-right: 6px;
+        }
+
+        /* FOOTER */
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            text-align: center;
+            background: #003366;
+            color: white;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <!-- Replace 'logo.jpeg' with your actual logo image file -->
+            <img src="logo.jpeg" alt="Church Logo">
+            <span>Merciful God Church Ireland (E.P.F.I)</span>
+        </div>
+
+        <nav class="nav">
+            <buttom><a href="index.html">Home</a></buttom>
+            <buttom><a href="about.html">About Us</a></buttom>
+            <buttom><a href="ministries.html">Ministries</a></buttom>
+			<buttom><a href="Contact Us.html">Contact Us</a></buttom>
+            <buttom class="active"><a href="sermons.html">Sermons</a></buttom>
+            
+        </nav>
+    </header>
+
+    <!-- PAGE TITLE -->
+    <section class="page-title">
+        <h1>Our Sermons</h1>
+        <p>Browse messages and teachings from Merciful God Church</p>
+    </section>
+
+    <!-- SPEAKER DROPDOWN -->
+    <section class="speaker-filter">
+        <label for="enmse_speakers">Browse by Speaker:</label>
+
+        <select name="enmse_speakers" id="enmse_speakers" class="enmse_speakers"> 
+            <option value="0">- Browse Speakers -</option>
+            <option value="&amp;enmse_spid=5">Bienvenu Iyolo</option>
+            <option value="&amp;enmse_spid=6">Nene Iyolo</option>
+            <option value="&amp;enmse_spid=10"> Camile Situ</option>
+            <option value="&amp;enmse_spid=9"> Toto Chiaku</option>
+            <option value="&amp;enmse_spid=4"> Nathalie Kakenj.</option>
+            <option value="&amp;enmse_spid=7">Children's Ministry</option>
+            <option value="&amp;enmse_spid=1">Women's Ministry</option>
+            <option value="&amp;enmse_spid=8"> Youth's Ministry</option>
+            <option value="&amp;enmse_spid=2">Acquila Kalemba</option>
+            <option value="&amp;enmse_spid=3">Lois Masengo</option>
+        </select>
+    </section>
+
+    <!-- SERMON CARDS -->
+    <section class="sermon-list">
+
+        <div class="sermon-card">
+            <h3>Walking in Faith</h3>
+            <p>A powerful teaching about strengthening your walk with God.</p>
+            <a class="watch-link" href="https://youtube.com">
+                <i class="fab fa-youtube"></i> Watch Sermon
+            </a>
+        </div>
+
+        <div class="sermon-card">
+            <h3>The Power of Prayer</h3>
+            <p>Learn how prayer can transform your daily life.</p>
+            <a class="watch-link" href="#">
+                <i class="fab fa-youtube"></i> Watch Sermon
+            </a>
+        </div>
+
+        <div class="sermon-card">
+            <h3> God's Grace & Mercy</h3>
+            <p>Understanding the depth of God's unconditional love.</p>
+            <a class="watch-link" href="#">
+                <i class="fab fa-youtube"></i> Watch Sermon </a>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        &copy; 2025 Merciful God Church Ireland. All rights reserved.
+    </footer>
+
+    <script>
+        // Get a reference to the dropdown list element
+        const speakerDropdown = document.getElementById('enmse_speakers');
+
+        // Add an event listener to run a function every time the selection changes
+        speakerDropdown.addEventListener('change', function() {
+            // Get the selected value and text
+            const selectedValue = this.value;
+            const selectedText = this.options[this.selectedIndex].text;
+
+            // Simple Demo Action: Display an alert with the selected speaker's name
+            if (selectedValue !== "0") {
+                alert("Demo: You selected the speaker: " + selectedText + ". In a real application, the sermons list would now be filtered.");
+            } else {
+                 alert("Demo: You selected the default option.");
+            }
+        });
+    </script>
+
+</body>
+</html>

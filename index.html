@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merciful God Church Ireland (E.P.F.I)</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- FONT AWESOME ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <img src="logo.jpeg" alt="Merciful God Church Ireland">
+            <span> <strong>Merciful God Church Ireland (E.P.F.I)</strong></span>
+        </div>
+
+        <!-- NAVIGATION MENU -->
+     <div class="tab">
+	 <button class="tablinks active">Home</button>
+    <button class="tablinks" onclick="window.location.href='About Us.html'"> About Us</button>
+    <button class="tablinks" onclick="window.location.href='ministries.html'">Ministries</button>
+    <button class="tablinks" onclick="window.location.href='sermons.html'">Sermons</button>
+    <button class="tablinks" onclick="window.location.href='contact Us.html'">Contact Us</button>
+</div>
+  <!-- LANGUAGE SWITCHER -->
+        <div class="language-switcher">
+            <button onclick="setLanguage('ln')">LG</button>
+            <button onclick="setLanguage('fr')">FR</button>
+            <button onclick="setLanguage('sw')">SW</button>
+        </div>
+
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Merciful God Church Ireland (E.P.F.I)</h1>
+            <p>Nzambe Malamu — A Place of Worship, Love, and Community</p>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="content">
+        <h2 data-key = "aboutTitle">About Us</h2>
+        <p data-key="AboutText"> Learn Our Church History, Leadership, Mission and Beliefs.</p>
+    </section>
+
+      <!-- SERMONS SECTION -->
+    
+    <section id="sermons" class="content">
+        <h2 data-key="SermonTitle"> Watch Our Service Live</h2>
+
+        <div class="sermon-live-container">
+		
+            <iframe id="live-stream-player"
+                    src="https://www.youtube.com/embed/VIDEO_ID"
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+            </iframe>
+			
+        </div>
+
+        <!-- The existing sermon box for past sermons can go below or be moved to a separate "Sermons" page -->
+        <div class="sermon-box">
+            <h3 class="sermon-title" data-key="sermoSubtitle">Last Sunday's Sermon: “Walking in Faith”</h3>
+            <p class="sermon-detail" data-key="sermonDetail">Worship and Praise</p>
+            <p class="sermon-detail">Time: <time datetime="11:00">11:00</time> - <time datetime="13:00">13:00</time></p>
+            <a href="www.youtube.com" target="_blank" rel="noopener noreferrer" class="watch-link">
+               Click here to Watch  directly on YouTube
+            </a>
+        </div>
+    </section>
+
+
+
+    <!-- EVENTS SECTION -->
+    <section id="events" class="content">
+        <h2>Upcoming Event</h2>
+        <p>Youth Convention Waterford</p>
+        <p>December 20th @ 3pm - 7pm</p>
+
+       
+		<div class="events-flex">
+        
+		<img src="Event1-icon.jpg" alt="God looks at The Heart John 6:9">
+		
+		<video class="event-video" controls>
+		<source src="event2.mp4" type="video/mp4">
+		</video>
+        
+    </div>
+		
+<br>
+        <div class="event-box">
+            <p><strong>Community Evangelisation Outreach – Every Saturday</strong></p>
+            <p><strong>Waterford City @ 2pm</strong></p>
+            <p><strong>All are Welcome to hear the Word of God</strong></p>
+        </div>
+    </section>
+
+
+
+    <!-- DONATIONS -->
+    <section id="donations" class="content">
+        <h2>Donations</h2>
+        <p>Support the ministry through online giving.</p>
+        <a href="https://www.paypal.com/donate/buttons" 
+           target="_blank" class="donate-box">Donate Now</a>
+    </section>
+
+
+
+    <!-- EVANGELISATION -->
+    <section id="evangelisation" class="content">
+        <h2>Evangelisation</h2>
+		<div class="evangelisation-content">
+            
+            <img src="eva.jpg" alt="Church members doing public outreach" class="evangelisation-img">
+            <div>
+        <p>Public Outreach and Community Programs.</p>
+		 <a href="join.html" class="cta-button"><strong>Get Involved </strong></a>
+		 </div>
+		 </div>
+    </section>
+
+
+
+    <!-- MEDIA -->
+    <section id="media" class="content">
+        <h2>Media Gallery</h2>
+        <p>Photos and Videos from church activities.</p>
+		
+		 <div class="media-gallery">
+        <!-- Added tabindex for potential future JS lightbox integration -->
+        <img src="media1.jpg" alt="Church Photo 1" tabindex="0">
+        <img src="media3.jpg" alt="Church Photo 3" tabindex="0">
+        <img src="media4.jpg" alt="Church Photo 4" tabindex="0">
+        <img src="media5.jpg" alt="Church Photo 5" tabindex="0">
+         
+       	<!-- One video -->
+		<video class="media-video" controls tabindex="0">
+		<source src="media.mp4" type="video/mp4">
+		Your browser does not support video playback.
+		</video>
+    </div>
+		
+    </section>
+
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <p>Email: info@mercifulgodchurch.com</p>
+		<p> Phone: +353860893362</p>
+        <p>Address: Six Cross Roads, Waterford, Ireland</p>
+        <p>You can reach us anytime. Follow us on social media:</p>
+
+        <div class="social-icons">
+            <a href="https://facebook.com/MercifulGodChurch" target="_blank" class="social-icon fb">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="https://youtube.com/@MercifulGodChurch" target="_blank" class="social-icon yt">
+                <i class="fab fa-youtube"></i>
+            </a>
+    <!-- WHATSAPP ICON (using church phone number) -->
+        <a href="https://wa.me/353860893362" target="_blank" class="social-icon wa">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+           
+        </div>
+    </section>
+
+
+
+    <!-- FLOATING BUTTONS -->
+    <a href="https://www.paypal.com/donate/buttons" target="_blank" class="floating-donate">Donate</a>
+    <a href="join.html" class="floating-join">Join In Person</a>
+
+
+
+    <!-- FOOTER -->
+    <footer>
+        &copy; 2025 Merciful God Church Ireland. All rights reserved
+		<p> Charity Number 000000YH
+    </footer>
+<!-- Add a placeholder for a script file -->
+<script src="script.js" defer type="module"></script>
+<script src="lang.js"></script>
+
+</body>
+</html>
